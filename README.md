@@ -17,3 +17,6 @@
 **Технологии**
 
 `Python` · `Django` · `SQL` · `PostgreSQL` · `SQLite` · `HTTP API` · `Docker Compose` · `Git` · `Excel` · `другие`
+
+
+🌐 [Посмотреть сайт Republic of Health](https://genshininfarct.github.io/Republic_of_Health/)
